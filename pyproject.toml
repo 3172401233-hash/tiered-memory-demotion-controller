@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiered-memory-demotion-controller"
+version = "1.0.0"
+description = "Crash-safe, anti-thrashing tiered-memory demotion controller with deterministic validation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["tiered_memory_demotion_controller"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
